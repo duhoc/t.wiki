@@ -1,2 +1,3 @@
 * [Du hoc Anh: Hoc bong dai hoc cho sinh vien quoc te tai Dai hoc Kingston nam 2014](https://github.com/duhoc/t/wiki/Du-hoc-Anh:-Hoc-bong-dai-hoc-cho-sinh-vien-quoc-te-tai-Dai-hoc-Kingston-nam-2014)
 * [Học bổng Đại học Úc trường Curtin](https://github.com/duhoc/t/wiki/Học-bổng-Đại-học-Úc-trường-Curtin)
+* [Hoạt động ngoại khóa cho du học sinh Úc](https://github.com/duhoc/t/wiki/Ho%E1%BA%A1t-%C4%91%E1%BB%99ng-ngo%E1%BA%A1i-kh%C3%B3a-cho-du-h%E1%BB%8Dc-sinh-%C3%9Ac)
